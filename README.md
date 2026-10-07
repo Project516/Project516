@@ -7,15 +7,13 @@
 
 ### Hobbyist developer
 
-- I'm currently learning **C**
-
 - I'm looking to collaborate on **open source projects**
 
 - Ask me about **Linux!**
 
 - Fun fact: **I daily drive Fedora**
 
-- I regularly write articles on **[https://project516.dev/blog](https://project516.dev/blog)**
+- I sometimes write articles on **[https://project516.dev/blog](https://project516.dev/blog)**
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
