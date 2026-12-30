@@ -13,7 +13,7 @@
 
 - Fun fact: **I daily drive Fedora**
 
-- I sometimes write articles on **[https://project516.dev/blog](https://project516.dev/blog)**
+- I sometimes write articles on **[https://project516.dev/blog.html](https://project516.dev/blog.html)**
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
